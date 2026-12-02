@@ -71,6 +71,7 @@
     <string name="no_main_db_title">Download main database</string>
     <string name="no_main_db_text">Database is not present. For the app to perform most of its functions you need to download DB. It will take around 25 MB of traffic.</string>
     <string name="download_main_db">Download database</string>
+    <string name="download_main_db_confirm">The community database (around 25 MB) is built from reports by users mostly outside Iran, so it may not help with Iranian numbers. Download it anyway?</string>
     <string name="main_db_downloading">Downloading DB…</string>
 
     <string name="secondary_db_updating">Updating DB…</string>

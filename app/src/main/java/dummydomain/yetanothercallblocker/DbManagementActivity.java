@@ -6,6 +6,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.TextView;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
 import org.greenrobot.eventbus.Subscribe;
@@ -84,6 +85,18 @@ public class DbManagementActivity extends AppCompatActivity {
         clearMessage();
 
         startDbInfoTask();
+    }
+
+    public void onDownloadMainDbClick(View view) {
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.no_main_db_title)
+                .setMessage(R.string.download_main_db_confirm)
+                .setPositiveButton(R.string.download_main_db, (d, w) -> {
+                    clearMessage();
+                    TaskService.start(this, TaskService.TASK_DOWNLOAD_MAIN_DB);
+                })
+                .setNegativeButton(R.string.no, null)
+                .show();
     }
 
     public void onUpdateDbButtonClick(View view) {
