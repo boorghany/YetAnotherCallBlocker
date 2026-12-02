@@ -2,7 +2,8 @@ apply plugin: 'com.android.application'
 apply plugin: 'org.greenrobot.greendao'
 
 android {
-    compileSdkVersion 30
+    namespace 'dummydomain.yetanothercallblocker'
+    compileSdkVersion 35
     defaultConfig {
         applicationId "dummydomain.yetanothercallblocker"
         minSdkVersion 14
@@ -15,6 +16,14 @@ android {
                 arguments = [eventBusIndex: 'dummydomain.yetanothercallblocker.EventBusIndex']
             }
         }
+    }
+    buildFeatures {
+        buildConfig true
+        resValues true
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
     }
     buildTypes {
         release {
