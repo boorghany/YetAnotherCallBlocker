@@ -1,0 +1,18 @@
+// Vendored from https://gitlab.com/xynngh/LibPhoneNumberInfo (module "sia"),
+// commit c77bdd2b69 - the same revision the app used to pull from jitpack.
+// Building it from source here removes the jitpack supply-chain dependency.
+apply plugin: 'java-library'
+
+sourceCompatibility = 1.8
+targetCompatibility = 1.8
+
+dependencies {
+    implementation 'org.slf4j:slf4j-api:1.7.32'
+    //noinspection GradleDependency: 3.12.* is the latest version compatible with Android <5
+    api 'com.squareup.okhttp3:okhttp:3.12.13'
+    implementation 'commons-codec:commons-codec:1.15' // beware: a version included in Android may be used instead
+    // org.json is part of the Android framework; compile against it only.
+    compileOnly 'org.json:json:20210307'
+
+    testImplementation 'junit:junit:4.13.2'
+}

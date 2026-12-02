@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.content.pm.ActivityInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
+import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 
@@ -22,14 +23,13 @@ public class DummyDialerActivity extends AppCompatActivity {
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        Intent intent = getIntent();
-        LOG.info("onCreate() intent: {}", intent);
+        Intent intent = buildForwardIntent(getIntent());
+        LOG.info("onCreate() forwarding action: {}", intent != null ? intent.getAction() : null);
 
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
-            return; // not applicable to earlier versions
+        if (intent == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
+            finish();
+            return; // unsupported intent, or not applicable to earlier versions
         }
-
-        intent.setComponent(null);
 
         ActivityInfo found = null;
 
@@ -38,7 +38,7 @@ public class DummyDialerActivity extends AppCompatActivity {
             ActivityInfo activityInfo = info.activityInfo;
             if (activityInfo != null && activityInfo.applicationInfo.enabled
                     && !activityInfo.packageName.equals(BuildConfig.APPLICATION_ID)) {
-                LOG.debug("onCreate() found match: {}", activityInfo);
+                LOG.debug("onCreate() found match: {}/{}", activityInfo.packageName, activityInfo.name);
                 found = activityInfo;
                 break; // should explicitly prefer default dialer (by packageName)?
             }
@@ -52,6 +52,38 @@ public class DummyDialerActivity extends AppCompatActivity {
         }
 
         finish();
+    }
+
+    /**
+     * This activity is exported (a "Phone app" must handle DIAL), so any app can start it
+     * with an arbitrary intent. Never re-send the caller's intent as-is: that would let
+     * other apps launch activities - with their extras, flags and URI grants - under this
+     * app's identity. Rebuild a minimal VIEW/DIAL intent with at most a tel: URI instead.
+     */
+    @Nullable
+    static Intent buildForwardIntent(@Nullable Intent source) {
+        if (source == null) return null;
+
+        String action = source.getAction();
+        if (!Intent.ACTION_DIAL.equals(action) && !Intent.ACTION_VIEW.equals(action)) {
+            return null;
+        }
+
+        Uri data = source.getData();
+        if (data != null && !"tel".equals(data.getScheme())) {
+            return null;
+        }
+        if (data == null && Intent.ACTION_VIEW.equals(action)) {
+            return null;
+        }
+
+        Intent intent = new Intent(action);
+        if (data != null) {
+            intent.setData(Uri.fromParts("tel", data.getSchemeSpecificPart(), null));
+        }
+        intent.addCategory(Intent.CATEGORY_DEFAULT);
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        return intent;
     }
 
 }

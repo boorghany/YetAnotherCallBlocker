@@ -13,7 +13,6 @@ allprojects {
     repositories {
         google()
         mavenCentral()
-        maven { url 'https://jitpack.io' }
     }
 }
 
@@ -22,6 +21,6 @@ task clean(type: Delete) {
 }
 
 wrapper {
-    gradleVersion = "7.2"
+    gradleVersion = "7.3.3"
     distributionType = Wrapper.DistributionType.ALL
 }

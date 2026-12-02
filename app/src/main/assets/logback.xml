@@ -1,4 +1,6 @@
 <configuration>
+    <!-- Release builds log WARN and above only: lower levels include phone numbers
+         and call details. Debug builds keep TRACE (src/debug/assets/logback.xml). -->
     <appender name="logcat" class="ch.qos.logback.classic.android.LogcatAppender">
         <tagEncoder>
             <pattern>%logger{23}</pattern>
@@ -8,7 +10,7 @@
         </encoder>
     </appender>
 
-    <root level="TRACE">
+    <root level="WARN">
         <appender-ref ref="logcat" />
     </root>
 </configuration>
