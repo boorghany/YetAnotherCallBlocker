@@ -1,0 +1,255 @@
+<resources>
+    <string name="app_name">Yet Another Call Blocker</string>
+
+    <string name="notification_channel_group_name_incoming_calls">تماس‌های ورودی</string>
+    <string name="notification_channel_group_name_blocked_calls">تماس‌های مسدودشده</string>
+    <string name="notification_channel_group_name_services">سرویس‌ها</string>
+
+    <string name="notification_channel_name_known">تماس‌های شناخته‌شده</string>
+    <string name="notification_channel_name_positive">تماس‌های مثبت</string>
+    <string name="notification_channel_name_neutral">تماس‌های خنثی</string>
+    <string name="notification_channel_name_unknown">تماس‌های ناشناس</string>
+    <string name="notification_channel_name_negative">تماس‌های منفی</string>
+    <string name="notification_channel_name_blocked_info">اطلاعات مسدودسازی</string>
+    <string name="notification_channel_name_monitoring_service">سرویس پایش</string>
+    <string name="notification_channel_name_tasks">وظایف</string>
+
+    <string name="notification_incoming_call_contact">مخاطب</string>
+    <string name="notification_incoming_call_positive">تماس مثبت</string>
+    <string name="notification_incoming_call_neutral">تماس خنثی</string>
+    <string name="notification_incoming_call_unknown">تماس ناشناس</string>
+    <string name="notification_incoming_call_negative">تماس منفی</string>
+
+    <string name="notification_blocked_call">تماس مسدودشده</string>
+
+    <string name="notification_incoming_call_text_description">منفی: %1$d، مثبت: %2$d، خنثی: %3$d</string>
+
+    <string name="notification_background_operation">در حال انجام عملیات پس‌زمینه…</string>
+
+    <string name="sia_category_none">هیچ‌کدام</string>
+    <string name="sia_category_telemarketer">بازاریاب تلفنی</string>
+    <string name="sia_category_dept_collector">وصول‌کننده‌ی مطالبات</string>
+    <string name="sia_category_silent">بی‌صدا</string>
+    <string name="sia_category_nuisance">مزاحم</string>
+    <string name="sia_category_unsolicited">ناخواسته</string>
+    <string name="sia_category_call_center">مرکز تماس</string>
+    <string name="sia_category_fax">فکس</string>
+    <string name="sia_category_nonprofit">سازمان غیرانتفاعی</string>
+    <string name="sia_category_political">سیاسی</string>
+    <string name="sia_category_scam">کلاهبرداری</string>
+    <string name="sia_category_prank">شوخی</string>
+    <string name="sia_category_sms">پیامک</string>
+    <string name="sia_category_survey">نظرسنجی</string>
+    <string name="sia_category_other">سایر</string>
+    <string name="sia_category_financial_service">خدمات مالی</string>
+    <string name="sia_category_company">شرکت</string>
+    <string name="sia_category_service">خدمات</string>
+    <string name="sia_category_robocall">تماس رباتی</string>
+    <string name="sia_category_safe_personal">شخصی امن</string>
+    <string name="sia_category_safe_company">شرکت امن</string>
+    <string name="sia_category_safe_nonprofit">غیرانتفاعی امن</string>
+
+    <string name="title_activity_reviews">نظرها</string>
+    <string name="reviews_loading">در حال بارگیری نظرها…</string>
+    <string name="reviews_loading_error">خطا در بارگیری نظرها</string>
+
+    <string name="denied_permissions_message">به دلیل ردشدن مجوزها، ممکن است قابلیت‌های زیر کار نکنند:</string>
+    <string name="feature_info">اعلان‌ها</string>
+    <string name="feature_call_blocking">مسدودسازی تماس</string>
+    <string name="feature_contacts">استفاده از مخاطبان</string>
+    <string name="denied_default_dialer_message">مسدودسازی پیشرفته‌ی تماس کار نخواهد کرد، زیرا برنامه به عنوان «برنامه‌ی تلفن» تنظیم نشده است</string>
+    <string name="denied_call_screening_role_message">مسدودسازی پیشرفته‌ی تماس کار نخواهد کرد، زیرا برنامه به عنوان «برنامه‌ی شناسه‌ی تماس‌گیرنده» تنظیم نشده است</string>
+    <string name="default_caller_id_app">«برنامه‌ی شناسه‌ی تماس‌گیرنده» پیش‌فرض</string>
+    <string name="default_caller_id_app_unset">در تنظیمات سیستم، در بخش «برنامه‌های پیش‌فرض»، برنامه‌ی دیگری را به عنوان «برنامه‌ی شناسه‌ی تماس‌گیرنده» انتخاب کنید</string>
+    <string name="default_phone_app">«برنامه‌ی تلفن» پیش‌فرض</string>
+    <string name="default_phone_app_set">در تنظیمات سیستم، در بخش «برنامه‌های پیش‌فرض»، «Yet Another Call Blocker» را به عنوان «برنامه‌ی تلفن» انتخاب کنید</string>
+    <string name="default_phone_app_unset">در تنظیمات سیستم، در بخش «برنامه‌های پیش‌فرض»، برنامه‌ی دیگری را به عنوان «برنامه‌ی تلفن» انتخاب کنید</string>
+    <string name="open_system_settings">باز کردن تنظیمات</string>
+
+    <string name="call_log_permission_message">برای دیدن تماس‌های اخیر، مجوز «تلفن» را بدهید</string>
+
+    <string name="no_main_db_title">بارگیری پایگاه داده‌ی اصلی</string>
+    <string name="no_main_db_text">پایگاه داده موجود نیست. برای اینکه برنامه بیشتر کارهای خود را انجام دهد، باید پایگاه داده را بارگیری کنید. این کار حدود ۲۵ مگابایت ترافیک مصرف می‌کند.</string>
+    <string name="download_main_db">بارگیری پایگاه داده</string>
+    <string name="main_db_downloading">در حال بارگیری پایگاه داده…</string>
+
+    <string name="secondary_db_updating">در حال به‌روزرسانی پایگاه داده…</string>
+
+    <string name="online_reviews">نظرهای آنلاین</string>
+    <string name="add_web_review">افزودن نظر (وب)</string>
+    <string name="back">بازگشت</string>
+    <string name="yes">بله</string>
+    <string name="no">خیر</string>
+    <string name="done">انجام شد</string>
+    <string name="error">خطا</string>
+
+    <string name="are_you_sure">مطمئن هستید؟</string>
+    <string name="load_reviews_confirmation_message">بارگیری نظرهای آنلاین، شماره را برای یک سرویس شخص ثالث ارسال می‌کند. آیا مطمئن هستید که می‌خواهید این کار را برای شماره‌ای که در مخاطبان شما موجود است انجام دهید؟</string>
+
+    <string name="open_settings_activity">تنظیمات</string>
+    <string name="title_settings_activity">تنظیمات</string>
+    <string name="settings_category_main">اصلی</string>
+    <string name="settings_category_call_blocking">مسدودسازی تماس</string>
+    <string name="show_notifications_for_known_callers">اعلان برای تماس‌گیرندگان شناخته‌شده</string>
+    <string name="show_notifications_for_known_callers_summary">نمایش اعلان برای تماس‌گیرندگان شناخته‌شده (شماره‌های موجود در مخاطبان)</string>
+    <string name="show_notifications_for_unknown_callers">اعلان برای تماس‌گیرندگان ناشناس</string>
+    <string name="show_notifications_for_unknown_callers_summary">نمایش اعلان برای تماس‌گیرندگان ناشناس (نه در مخاطبان و نه در پایگاه داده‌ی شماره‌ها)</string>
+    <string name="show_notifications_for_blocked_calls">اطلاع‌رسانی درباره‌ی تماس‌های مسدودشده</string>
+    <string name="show_notifications_for_blocked_calls_summary">نمایش اعلان پس از مسدود شدن یک تماس</string>
+    <string name="blocked_call_notifications_disable_message">اگر تماس‌ها بدون اعلان مسدود شوند، ممکن است به طور اتفاقی تماسی را از دست بدهید</string>
+    <string name="blocked_call_notifications_disable_confirmation">با این حال غیرفعال شود</string>
+    <string name="notification_settings">تنظیمات اعلان‌ها</string>
+
+    <string name="incoming_call_notifications">اعلان‌های تماس ورودی</string>
+    <string name="incoming_call_notifications_summary">نمایش اعلانی با خلاصه‌ی اطلاعات شماره (امتیاز، تعداد نظرها، دسته) هنگام تماس‌های ورودی</string>
+    <string name="block_negative_sia_short">مسدودسازی بر اساس امتیاز</string>
+    <string name="block_negative_sia">مسدودسازی بر پایه‌ی امتیاز</string>
+    <string name="block_negative_sia_numbers_summary">مسدود کردن تماس‌های شماره‌هایی که امتیاز منفی دارند (بر اساس یک پایگاه داده‌ی مبتنی بر مشارکت کاربران)</string>
+    <string name="block_hidden_number">مسدود کردن شماره‌های پنهان</string>
+    <string name="block_hidden_number_summary">مسدود کردن تماس‌های شماره‌های پنهان. ممکن است در «حالت مسدودسازی پیشرفته‌ی تماس» عملکرد متفاوتی (بهتر یا بدتر) داشته باشد</string>
+    <string name="block_blacklisted_short">مسدودسازی فهرست سیاه</string>
+    <string name="block_blacklisted">مسدود کردن شماره‌های فهرست سیاه</string>
+    <string name="block_blacklisted_summary">مسدود کردن تماس‌های شماره‌هایی که به فهرست سیاه افزوده شده‌اند</string>
+    <string name="use_call_screening_service">حالت مسدودسازی پیشرفته‌ی تماس</string>
+    <string name="use_call_screening_service_summary">امکان مسدود کردن تماس را پیش از شروع زنگ خوردن تلفن فراهم می‌کند. نیازمند آن است که برنامه به عنوان «برنامه‌ی تلفن» (اندروید ۷ تا ۹) یا «برنامه‌ی شناسه‌ی تماس‌گیرنده» (اندروید ۱۰ و بالاتر) تنظیم شود</string>
+    <string name="use_monitoring_service">استفاده از سرویس پایش</string>
+    <string name="use_monitoring_service_summary">یک سرویس پایش همیشه فعال را روشن می‌کند که در برخی گوشی‌ها به دریافت رویدادهای تلفنی کمک می‌کند. این قابلیت را فقط زمانی فعال کنید که مسدودسازی تماس و اعلان‌های اطلاعاتی کار نمی‌کنند. این قابلیت بر عمر باتری تأثیری ندارد</string>
+    <string name="auto_updates">به‌روزرسانی خودکار پایگاه داده</string>
+    <string name="auto_updates_summary">دریافت خودکار به‌روزرسانی‌های روزانه‌ی پایگاه داده‌ی شماره‌ها (این به‌روزرسانی‌ها تدریجی هستند، بنابراین ترافیک بسیار کمی مصرف می‌کنند)</string>
+    <string name="use_contacts">استفاده از مخاطبان</string>
+    <string name="use_contacts_summary">شماره‌های موجود در مخاطبان هرگز مسدود نمی‌شوند و نام مخاطب در سراسر برنامه کنار شماره یا به جای آن نمایش داده می‌شود</string>
+    <string name="ui_mode">زمینه‌ی رابط کاربری</string>
+    <string name="ui_mode_day">روشن</string>
+    <string name="ui_mode_night">تیره</string>
+    <string name="ui_mode_auto">پیروی از سیستم</string>
+    <string name="call_log_grouping">گروه‌بندی تاریخچه‌ی تماس‌ها</string>
+    <string name="call_log_grouping_none">بدون گروه‌بندی</string>
+    <string name="call_log_grouping_consecutive">تماس‌های پیاپی</string>
+    <string name="call_log_grouping_day">غیرپیاپی در یک روز</string>
+
+    <string name="settings_screen_advanced">تنظیمات پیشرفته</string>
+    <string name="settings_category_database">پایگاه داده</string>
+    <string name="block_in_limited_mode">مسدودسازی در حالت Direct Boot</string>
+    <string name="block_in_limited_mode_summary">انواع مسدودسازی مجاز در حالت Direct Boot (در این حالت نمی‌توان به طور قابل اعتماد از مخاطبان به عنوان فهرست سفید استفاده کرد)</string>
+    <string name="block_in_limited_mode_rating">بر اساس امتیاز</string>
+    <string name="block_in_limited_mode_blacklist">فهرست سیاه</string>
+    <string name="settings_category_country_codes">کد کشورها</string>
+    <string name="country_codes_info">توضیح</string>
+    <string name="country_codes_info_summary">کد کشورها در درخواست‌های ارسالی به سرورهای شخص ثالث استفاده می‌شوند. این کدها طوری تنظیم شده‌اند که رفتار برنامه‌ی رسمی شخص ثالث را تقلید کنند. اگر کدها با کشور واقعی شما (که ممکن است از روی نشانی IP شما شناسایی شود) مطابقت داشته باشند، درخواست‌های شما کمترین جلب توجه را خواهند داشت. به طور پیش‌فرض شناسایی خودکار (بر پایه‌ی اطلاعات شبکه‌ی تلفن همراه یا زبان سیستم) به کار می‌رود که برای بیشتر کاربران مناسب است، اما می‌توانید کدها را دستی تنظیم کنید. کدهای دو‌حرفی ISO 3166 (مانند US) مورد انتظار هستند</string>
+    <string name="country_codes_info_summary_addition">شناسایی‌شده به طور خودکار: %s</string>
+    <string name="country_code_override">کد کشور</string>
+    <string name="country_code_override_summary">کد کشوری که در همه‌ی درخواست‌ها استفاده می‌شود. برای شناسایی خودکار، خالی بگذارید</string>
+    <string name="country_code_for_reviews_override">کد کشور برای نظرها</string>
+    <string name="country_code_for_reviews_override_summary">کد کشوری که در درخواست‌های نظرهای آنلاین استفاده می‌شود. قرار است نمایانگر کشور تماس‌گیرنده باشد. برای شناسایی خودکار، خالی بگذارید</string>
+    <string name="country_code_incorrect_format">قالب کد کشور نادرست است. مقدار به‌روزرسانی نشد</string>
+    <string name="database_download_url">نشانی بارگیری پایگاه داده‌ی اصلی</string>
+    <string name="settings_category_debugging">اشکال‌زدایی</string>
+    <string name="save_crashes_to_external_storage">ذخیره‌ی گزارش‌ها در حافظه‌ی عمومی</string>
+    <string name="save_crashes_to_external_storage_summary">ذخیره‌ی گزارش‌های خرابی و لاگ‌ها در حافظه‌ی عمومی؛ در غیر این صورت گزارش‌های خرابی در یک پوشه‌ی خصوصی برنامه ذخیره می‌شوند. گزارش‌ها ممکن است داده‌های حساس (شماره‌های تلفن، نام مخاطبان) داشته باشند. برنامه‌های دیگری که مجوز حافظه دارند ممکن است به این داده‌ها در حافظه‌ی عمومی دسترسی داشته باشند</string>
+    <string name="save_logcat_on_crash">ذخیره‌ی logcat هنگام خرابی</string>
+    <string name="save_logcat_on_crash_summary">ذخیره‌ی خروجی logcat هنگام خرابی (علاوه بر یک stacktrace ساده)</string>
+    <string name="export_logcat">خروجی گرفتن از logcat</string>
+    <string name="export_logcat_summary">خروجی گرفتن از محتوای logcat و هم‌رسانی آن با برنامه‌ای به انتخاب شما (برای مثال با یک برنامه‌ی ایمیل). گزارش‌ها ممکن است داده‌های حساس (شماره‌های تلفن، نام مخاطبان) داشته باشند. فقط برنامه‌ی انتخاب‌شده به این داده‌ها دسترسی خواهد داشت</string>
+
+    <string name="settings_screen_db_filtering">پالایش پایگاه داده</string>
+    <string name="db_filtering_info">توضیح</string>
+    <string name="db_filtering_info_summary">این قابلیت امکان صرفه‌جویی در فضای ذخیره‌سازی را با حذف برخی داده‌هایی که به شما مربوط نیستند (مانند شماره‌های متعلق به منطقه‌ها یا کشورهای دیگر) فراهم می‌کند. بر عملکرد کلی برنامه (مانند مسدودسازی تماس) تأثیری ندارد. پالایش هنگام بارگیری اولیه‌ی پایگاه داده و هنگام به‌روزرسانی آن انجام می‌شود. داده‌های موجود (که پیش از فعال‌سازی پالایش بارگیری شده‌اند) را می‌توان با گزینه‌ی «پالایش پایگاه داده» در پایین پالایش کرد. غیرفعال کردن این قابلیت یا تغییر پارامترهای آن، داده‌های حذف‌شده را بازنمی‌گرداند؛ برای این کار باید پایگاه داده را دوباره بارگیری کنید</string>
+    <string name="db_filtering_enabled">پالایش فعال است</string>
+    <string name="db_filtering_enabled_summary">پالایش را هنگام بارگیری و به‌روزرسانی پایگاه داده فعال می‌کند</string>
+    <string name="db_filtering_prefixes_to_keep">پیش‌شماره‌های نگه‌داری‌شده</string>
+    <string name="db_filtering_prefixes_to_keep_summary">فهرستی از پیش‌شماره‌های شماره‌هایی که باید نگه‌داری شوند، جدا‌شده با ویرگول. پیش‌شماره‌ها باید به قالب بین‌المللی باشند (مانند ⁦+1234⁩). برای مثال، اگر فقط از شماره‌هایی که با ⁦+1⁩ شروع می‌شوند تماس دریافت می‌کنید، ⁦+1⁩ را در اینجا وارد کنید</string>
+    <string name="db_filtering_thorough">پالایش دقیق</string>
+    <string name="db_filtering_thorough_summary">اگر فعال باشد، تک‌تک بلوک‌های داده را بررسی می‌کند و شماره‌هایی را که با پیش‌شماره‌ها مطابقت ندارند حذف می‌کند. در غیر این صورت فقط بلوک‌های ناخواسته‌ی کامل را حذف می‌کند (و برخی شماره‌های ناخواسته در بلوک‌های مورد نیاز باقی می‌مانند). پیشنهاد می‌شود این گزینه روشن بماند. برای نگه‌داری شماره‌های کوتاه لازم است</string>
+    <string name="db_filtering_keep_short_numbers">نگه‌داری شماره‌های کوتاه</string>
+    <string name="db_filtering_keep_short_numbers_summary">شماره‌هایی را که کوتاه‌تر از طول مشخص‌شده هستند، بدون توجه به پیش‌شماره‌ها نگه می‌دارد</string>
+    <string name="db_filtering_keep_short_numbers_max_length">طول شماره‌های نگه‌داری‌شده</string>
+    <string name="db_filtering_keep_short_numbers_max_length_summary">بیشینه‌ی طول (با احتساب خود آن) شماره‌های کوتاهی که بدون توجه به پیش‌شماره‌ها نگه‌داری می‌شوند. برای مثال، مقدار ۵ شماره‌هایی را که ۵ رقم یا کمتر دارند نگه می‌دارد</string>
+    <string name="db_filtering_filter_db">پالایش پایگاه داده</string>
+    <string name="db_filtering_filter_db_summary">پالایش پایگاه داده را همین حالا اجرا می‌کند (برای پالایش داده‌های موجود)</string>
+    <string name="filtering_db">در حال پالایش پایگاه داده…</string>
+
+    <string name="no_number"><![CDATA[<بدون شماره>]]></string>
+    <string name="save">ذخیره</string>
+    <plurals name="selected_count">
+        <item quantity="one">%1$d مورد انتخاب شده</item>
+        <item quantity="other">%1$d مورد انتخاب شده</item>
+    </plurals>
+    <plurals name="selected_values">
+        <item quantity="one">انتخاب‌شده: %s</item>
+        <item quantity="other">انتخاب‌شده: %s</item>
+    </plurals>
+    <string name="selected_value_nothing">&lt;هیچ&gt;</string>
+
+    <string name="open_blacklist_activity">فهرست سیاه</string>
+    <string name="title_blacklist_activity">فهرست سیاه</string>
+    <plurals name="blacklist_item_stats">
+        <item quantity="one">تماس در %2$s</item>
+        <item quantity="other">%1$d تماس، آخرین: %2$s</item>
+    </plurals>
+    <string name="blacklist_item_date_no_info">بدون اطلاعات</string>
+    <string name="blacklist_item_no_calls">هرگز تماس نگرفته است</string>
+    <string name="blacklist_add">افزودن</string>
+    <string name="blacklist_select_all">انتخاب همه</string>
+    <string name="blacklist_delete">حذف</string>
+    <string name="blacklist_delete_confirmation">موارد انتخاب‌شده حذف شوند؟</string>
+    <string name="blacklist_export">برون‌بری</string>
+    <string name="blacklist_import">درون‌ریزی</string>
+    <string name="title_add_blacklist_item_activity">افزودن شماره</string>
+    <string name="title_edit_blacklist_item_activity">ویرایش شماره</string>
+    <string name="edit_blacklist_item_name">نام</string>
+    <string name="edit_blacklist_item_number_pattern">الگوی شماره</string>
+    <string name="number_pattern_incorrect">الگوی نادرست</string>
+    <string name="number_pattern_empty">الگوی خالی</string>
+    <string name="number_pattern_hint">شماره را به قالب ⁦+COUNTRY-NUMBER⁩ وارد کنید (همان‌گونه که اندروید در شماره‌گیر شما نشان می‌دهد). از «*» به عنوان علامت جایگزین برای صفر یا چند رقم و از «#» برای دقیقاً یک رقم استفاده کنید.</string>
+    <string name="info_icon_description">اطلاعات</string>
+    <string name="contacts_are_not_blocked_blacklist_notice">تماس‌های مخاطبان هرگز مسدود نمی‌شوند (حتی در صورت تطابق با الگو)</string>
+    <string name="contacts_are_not_blocked_not_enabled">تماس‌های مخاطبان ممکن است مسدود شوند، زیرا گزینه‌ی «استفاده از مخاطبان» فعال نیست!</string>
+    <string name="contacts_are_not_blocked_no_permission">تماس‌های مخاطبان ممکن است مسدود شوند، زیرا مجوز «مخاطبان» داده نشده است!</string>
+    <string name="info_in_blacklist">در فهرست سیاه</string>
+    <string name="info_in_blacklist_contact">در فهرست سیاه (مخاطبان مسدود نمی‌شوند)</string>
+    <string name="add_to_blacklist">افزودن به فهرست سیاه</string>
+
+    <string name="open_db_management_activity">مدیریت پایگاه داده</string>
+    <string name="db_management_activity_label">مدیریت پایگاه داده</string>
+    <string name="db_management_db_info">اطلاعات پایگاه داده</string>
+    <string name="db_management_reset_base">بازنشانی پایگاه داده</string>
+    <string name="db_management_reset_secondary">بازنشانی به‌روزرسانی‌ها</string>
+    <string name="db_management_update_db">به‌روزرسانی پایگاه داده</string>
+    <string name="db_management_update_result">به‌روزرسانی پایان یافت؛ نسخه‌ی پایگاه داده: %d</string>
+
+    <string name="title_lookup_number">جست‌وجوی شماره</string>
+    <string name="lookup_hint_input_number">شماره‌ی تلفن</string>
+    <string name="lookup_error_not_a_number">شماره‌ی تلفن مورد انتظار است</string>
+    <string name="lookup_clear_number">پاک کردن شماره</string>
+    <string name="lookup_paste_number">چسباندن شماره</string>
+    <string name="lookup_query_db">جست‌وجو (آفلاین)</string>
+    <string name="lookup_load_reviews">بارگیری نظرها (آنلاین)</string>
+    <string name="lookup_number_not_found">پیدا نشد</string>
+    <string name="lookup_res_category">دسته: %d</string>
+    <string name="lookup_res_featured_name">نام شاخص: %s</string>
+
+    <string name="monitoring_service_label">سرویس پایش تماس</string>
+    <string name="monitoring_service_description">سرویسی برای پایش وضعیت تلفن در پس‌زمینه</string>
+    <string name="monitoring_service_notification_title">در حال پایش تماس‌ها</string>
+
+    <string name="duration_h_m_s">%1$d ساعت و %2$d دقیقه و %3$d ثانیه</string>
+    <string name="duration_m_s">%1$d دقیقه و %2$d ثانیه</string>
+    <string name="duration_s">%d ثانیه</string>
+
+    <string name="open_about_activity">درباره</string>
+    <string name="about_activity">درباره</string>
+    <string name="version_string">v%s</string>
+    <string name="db_version">نسخه‌ی پایگاه داده: %s</string>
+    <string name="db_version_not_available">در دسترس نیست</string>
+    <string name="db_last_update_check">آخرین بررسی به‌روزرسانی: %s</string>
+    <string name="db_last_update_check_never">هرگز</string>
+    <string name="db_last_update_check_checking">در حال بررسی…</string>
+
+    <string name="motto">مسدود کردن تماس‌های ناخواسته بدون زحمت</string>
+    <string name="logo_description">نشان</string>
+    <string name="homepage">صفحه‌ی اصلی پروژه</string>
+    <string name="faq">پرسش‌های متداول</string>
+    <string name="translate">ترجمه‌ی برنامه در Weblate</string>
+    <string name="issues">دریافت پشتیبانی / گزارش مشکل</string>
+    <string name="license">این برنامه با مجوز AGPL-3.0-only منتشر شده است.</string>
+</resources>
