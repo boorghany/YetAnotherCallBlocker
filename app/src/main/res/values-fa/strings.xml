@@ -253,4 +253,5 @@
     <string name="translate">ترجمه‌ی برنامه در Weblate</string>
     <string name="issues">دریافت پشتیبانی / گزارش مشکل</string>
     <string name="license">این برنامه با مجوز AGPL-3.0-only منتشر شده است.</string>
+    <string name="fork_credit">این نسخه از فورک احمد بورقانی ساخته شده است. این فورک ترجمه‌ی فارسی را اضافه کرده و دانلود پایگاه داده‌ی مبتنی بر مشارکت کاربران را خودبه‌خود پیشنهاد نمی‌دهد. کد منبع:</string>
 </resources>

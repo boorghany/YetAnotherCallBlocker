@@ -42,6 +42,7 @@ public class AboutActivity extends AppCompatActivity {
         setLink(R.id.faq, R.string.url_faq, R.string.faq);
         setLink(R.id.translate, R.string.url_translate, R.string.translate);
         setLink(R.id.issues, R.string.url_issues, R.string.issues);
+        setLink(R.id.fork_link, R.string.url_fork, R.string.url_fork);
 
         ((TextView) findViewById(R.id.app_version)).setText(
                 getString(R.string.version_string, BuildConfig.VERSION_NAME));

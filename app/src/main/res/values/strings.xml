@@ -254,7 +254,9 @@
     <string name="translate">Translate the app on Weblate</string>
     <string name="issues">Get support / report a problem</string>
     <string name="license">This application is licensed under AGPL-3.0-only.</string>
+    <string name="fork_credit">This build comes from Ahmad Boorghany\'s fork of Yet Another Call Blocker. The fork adds a Persian translation and does not offer the community database on its own. Source code:</string>
     <string name="url_repo" translatable="false">https://gitlab.com/xynngh/YetAnotherCallBlocker</string>
+    <string name="url_fork" translatable="false">https://github.com/boorghany/YetAnotherCallBlocker</string>
     <string name="url_faq" translatable="false">https://gitlab.com/xynngh/YetAnotherCallBlocker/-/blob/master/FAQ.md</string>
     <string name="url_translate" translatable="false">https://hosted.weblate.org/engage/yet-another-call-blocker/</string>
     <string name="url_issues" translatable="false">https://gitlab.com/xynngh/YetAnotherCallBlocker/-/issues</string>
